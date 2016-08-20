@@ -5,7 +5,7 @@ Todos os nomes dos arquivos devem ser escritos em inglês. O nome do arquivo dev
 * Imports
 * Classes e Métodos
 
-##** 2. Classes**
+## ** 2. Classes**
 O nome das classes deve :
 * Começar com letra maiúscula, seguindo o padrão UpperCamelCase.
 * As palavras devem ser escritas no singular e não devem ser abreviada. 
