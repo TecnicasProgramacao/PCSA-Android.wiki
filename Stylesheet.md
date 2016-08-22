@@ -1,4 +1,4 @@
-# StylesSheet
+# Stylesheet
 
 Este documento trás uma série de convenções de codificação a serem utilizadas no projeto PCSA-Android.
 
