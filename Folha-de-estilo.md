@@ -3,11 +3,11 @@
 Este documento trás uma série de convenções de codificação a serem utilizadas no projeto PCSA-Android.
 
 
-* [Nomeação](#1-Nomeação)
-* [Formatação](#2-Formatação)
-* [Comentários](#3-Comentários)
-* [Boas práticas](#4-BoasPraticas)
-* [Exceções](#5-Exceções)
+1.  [Nomeação](#1-Nomeação)
+2.  [Formatação](#2-Formatação)
+3.  [Comentários](#3-Comentários)
+4.  [Boas práticas](#4-Boas-Praticas)
+5.  [Exceções](#5-Exceções)
 
 
 ***
