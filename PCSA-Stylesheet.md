@@ -4,9 +4,9 @@ This document brings a series of coding conventions to be used in the PCSA-Andro
 
 1.  [Naming](#1-naming)
 2.  [Formatting](#2-formatting)
-3.  [Comentários](#3-comentários)
-4.  [Boas práticas](#4-boas-práticas)
-5.  [Exceções](#5-exceções)
+3.  [Comments](#3-omments)
+4.  [Exception handling](#4-exception-handling)
+5.  [Good practices](#5-good-practices)
 
 
 ***
@@ -196,6 +196,7 @@ Operators `:`, `?`, `=`, `<`, `>`, `<=`, `>=`, `==`, `+=`, `-=`, `+`, `-`, `*`, 
 	
 ```
 **2.7 Spaces**
+
 There must not be spaces after or before `[`, `]` and `(`. Excluding just the `)` as there must be a space after it when it is written in blocks and is followed by a `{`.
 
 There should not be a space after a method name, `if`, `else if`, `switch`, `for`, `while`, `try`, `catch`.
@@ -205,31 +206,99 @@ There should not be a space after a method name, `if`, `else if`, `switch`, `for
 //bad example
 	
 ```
-# 3. Comments
+##3. Comments
 
-**3.1 ** Os comentários devem ser inicializados pela primeira vez com letra maiúscula e ser finalizando com ponto final para indicar que o comentário chegou ao fim.
+The comments must be first initialized with a capital letter and ended with a final dot '.' to indicate it's end. 
+
+**3.1 Class comment**
+
+* To document a class the `/* */` block comment should be used, with every new comment line precedded with a `*`.
+* The first line should be only composed by the opening comment block `/*`
+* Every new comment line should have a space after the `*`
+* The first comment should be a proper comment indicate what the class does and what it is like.
+* In the final lines should be a `@author` and a `@since` tags, describing who designed the class and since when it is a contributor.
+
 ```java
-//good example
-	
-//bad example
+// Example
+
+ /*
+  * Proper comment on the class like what it does and 
+  * if there are design level description
+  * 
+  * @author <Authorname>
+  * @since 2016-03-29 
+  */
 	
 ```
-**3.2** Para documentar um método ou uma classe, você deve usar o tipo '/ ** e * /.
+**3.2 Methods Comments**
+
+* To document a method the `/** */` block comment should be used, with every new line precedded with a `*`.
+* The first line should only be the `/**` and every new line should have a space between the `*` and the first character
+* The method comment must have a paragraph stating what is the purpouse of the method and it's proper behaviour
+* There must be the tag `@param`, if there are any parameters, explaining the meaning of it
+* There must be the tag `@return`, if the method is not a `void` method, explaining what is the returned result 
 ```java
-//good example
-	
-//bad example
+// Example
+/**
+ * Returns an Image object that can then be painted on the screen. 
+ * The url argument must specify an absolute {@link URL}. The name
+ * argument is a specifier that is relative to the url argument. 
+ * <p>
+ * This method always returns immediately, whether or not the 
+ * image exists. When this applet attempts to draw the image on
+ * the screen, the data will be loaded. The graphics primitives 
+ * that draw the image will incrementally paint on the screen. 
+ *
+ * @param  url  an absolute URL giving the base location of the image
+ * @param  name the location of the image, relative to the url argument
+ * @return      the image at the specified URL
+ * @see         Image
+ */
+ public Image getImage(URL url, String name) {
+        try {
+            return getImage(new URL(url, name));
+        } catch (MalformedURLException e) {
+            return null;
+        }
+ }
 	
 ```
 
-# 4. Boas práticas
-
-**4.1** Faça um comentário no início do arquivo informando o que o código faz, essa explicação deve ser feita iniciando com letra maiúscula e terminando com ponto final. 
+##4. Exception handling
+When you finish the `try` block, the `catch` must start in the same line with a space of the end of one and the beginning of the other.
 ```java
-//good example
-	
-//bad example
-	
+// good example
+	try {
+	    selectedButton = v;
+	    Intent intent = new Intent(Intent.ACTION_PICK, ContactsContract.Contacts.CONTENT_URI);
+	    startActivityForResult(intent, REQUEST_SELECT_CONTACT);
+	} catch (Exception e) {
+	    e.printStackTrace();
+	}
+
+	try {
+		// code
+	} catch (NullPointerException nullPointerException) {
+		// Throw exception
+	} catch(RuntimeException runtimeException) {
+		// Throw exception
+	}
+
+// bad example
+	try{
+	    index = Integer.parseInt( tag ) - 1 ;
+	}
+	catch ( ClassCastException | NumberFormatException e ){
+	    e.printStackTrace();
+	}
+
 ```
 
-# 5. Exceções
+##5. Good practices
+
+**4.1 Commits** 
+
+* Use meaningful commits mensages 
+* Do not commit small fragments of change (Over commit)
+* Do not add a merge commit
+
