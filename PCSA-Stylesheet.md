@@ -199,10 +199,21 @@ All logic, math and boolean operators should be treated this way, regarding just
 
 Operators `:`, `?`, `=`, `<`, `>`, `<=`, `>=`, `==`, `+=`, `-=`, `+`, `-`, `*`, `\`
 ```java
+
 //good example
-	
+    String title = getArguments().getString(TITLE_KEY);
+
+    if(title != null) {
+        // ...
+    }
+
 //bad example
-	
+    String title=getArguments().getString(TITLE_KEY);
+
+    if(title!= null) {
+        // ...
+    }
+
 ```
 **2.7 Spaces**
 
