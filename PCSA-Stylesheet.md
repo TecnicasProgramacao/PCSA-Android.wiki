@@ -143,8 +143,32 @@ The maximum size for a single line is 110 characters. The command should br divi
 The logic groups should be separated by a single blank new line.
 ```java
 //good example
+	TextView reporting_step1 = (TextView) rootView.findViewById(R.id.reporting_step1);
+	TextView reporting_step2 = (TextView) rootView.findViewById(R.id.reporting_step2);
+	TextView reporting_step3 = (TextView) rootView.findViewById(R.id.reporting_step3);
+	TextView reporting_step4 = (TextView) rootView.findViewById(R.id.reporting_step4);
+	TextView reporting_step5 = (TextView) rootView.findViewById(R.id.reporting_step5);
+	TextView reporting_step6 = (TextView) rootView.findViewById(R.id.reporting_step6);
+
+	reporting_step1.setText(Html.fromHtml(getResources().getString(R.string.helping1)));
+	reporting_step2.setText(Html.fromHtml(getResources().getString(R.string.helping2)));
+	reporting_step3.setText(Html.fromHtml(getResources().getString(R.string.helping3)));
+			reporting_step4.setText(Html.fromHtml(getResources().getString(R.string.helping4)));
+			reporting_step5.setText(Html.fromHtml(getResources().getString(R.string.helping5)));
 	
 //bad example
+	TextView reporting_step1 = (TextView) rootView.findViewById(R.id.reporting_step1);
+	TextView reporting_step2 = (TextView) rootView.findViewById(R.id.reporting_step2);
+	TextView reporting_step3 = (TextView) rootView.findViewById(R.id.reporting_step3);
+	TextView reporting_step4 = (TextView) rootView.findViewById(R.id.reporting_step4);
+	TextView reporting_step5 = (TextView) rootView.findViewById(R.id.reporting_step5);
+	TextView reporting_step6 = (TextView) rootView.findViewById(R.id.reporting_step6);
+	reporting_step1.setText(Html.fromHtml(getResources().getString(R.string.helping1)));
+	reporting_step2.setText(Html.fromHtml(getResources().getString(R.string.helping2)));
+	reporting_step3.setText(Html.fromHtml(getResources().getString(R.string.helping3)));
+			reporting_step4.setText(Html.fromHtml(getResources().getString(R.string.helping4)));
+			reporting_step5.setText(Html.fromHtml(getResources().getString(R.string.helping5)));
+	
 	
 ```
 
