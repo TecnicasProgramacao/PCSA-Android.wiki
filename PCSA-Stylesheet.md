@@ -222,9 +222,29 @@ There must not be spaces after or before `[`, `]` and `(`. Excluding just the `)
 There should not be a space after a method name, `if`, `else if`, `switch`, `for`, `while`, `try`, `catch`.
 ```java
 //good example
-	
+    public void onClick(View v) {
+        // ...
+    }
+
+    if(faqDesc.getVisibility() == View.INVISIBLE) {
+        // ...
+    }
+    else {
+        // ...
+    }
+
 //bad example
-	
+    public void onClick (View v){
+        // ...
+    }
+
+    if (faqDesc.getVisibility() == View.INVISIBLE) {
+        // ...
+    }
+    else{
+        // ...
+    }
+
 ```
 ##3. Comments
 
