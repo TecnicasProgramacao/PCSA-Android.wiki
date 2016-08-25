@@ -92,8 +92,10 @@ For classes and interfaces their name should begin with a capital letter, be in 
 Treat acronyms as a word.
 ```java
 //good example
+    private String urlQuery = "";
 
 //bad example
+    private String URLQuery = "";
 
 ```
 **1.6 Constants** 
