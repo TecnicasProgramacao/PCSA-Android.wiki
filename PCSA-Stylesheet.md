@@ -17,9 +17,10 @@ This document brings a series of coding conventions to be used in the PCSA-Andro
 
 All the project files should use UpperCamelCase on its name.
 ```java
-//good example
+        //good example
 	CustomAlertDialogFragment.java
-//bad example
+
+        //bad example
 	Customalertdialogfragment.java
 	Custom_Alert_Dialog_Fragment.java
 	customAlertDialogFragment.java
@@ -29,10 +30,12 @@ All the project files should use UpperCamelCase on its name.
 
 The atributes must be written in lowerCamelCase and there should be only one per line. Furthermore, the atributes should not be abbreviated must not have special characters. 
 ```java
-//good example
+
+        //good example
 	private Vibrator vibrator;
 	ImageView[] comradesViews;
-//bad example
+
+        //bad example
 	ImageView[] comrades_views;
 	ImageView[] comradesviews;
 	ImageView[] ComradesViews;
@@ -45,7 +48,8 @@ The atributes must be written in lowerCamelCase and there should be only one per
 * The methods names should have a name representing what it means, using a action verb.
 * After the closing parenthesis there should be a blank space before the opening bracket
 ```java
-//good example
+
+        //good example
 	private EditText findInput(View view) {
 
 	}
@@ -53,7 +57,8 @@ The atributes must be written in lowerCamelCase and there should be only one per
 	protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 	
 	}
-//bad example
+
+        //bad example
 	protected void onActivityResult(int requestCode,int resultCode,Intent data) {
 	
 	}
@@ -66,7 +71,8 @@ The atributes must be written in lowerCamelCase and there should be only one per
 
 For classes and interfaces their name should begin with a capital letter, be in the singular form, and must not be abbreviated. Names composed by multiple words should use the UpperCamelCase and there should not be any other character that is not present in the alphabet.
 ```java
-//good example
+
+        //good example
 	public class Confidentiality {
 		// Class code.
 	}
@@ -74,7 +80,8 @@ For classes and interfaces their name should begin with a capital letter, be in 
 	public class CircleOfTrustFragment {
 		// Class code.
 	}
-//bad example
+
+        //bad example
 	public class Trustees {
 		// Class code.
 	}
@@ -91,10 +98,11 @@ For classes and interfaces their name should begin with a capital letter, be in 
 
 Treat acronyms as a word.
 ```java
-//good example
+
+    //good example
     private String urlQuery = "";
 
-//bad example
+    //bad example
     private String URLQuery = "";
 
 ```
@@ -102,9 +110,11 @@ Treat acronyms as a word.
 
 Constants must be written in SCREAMING_SNAKE_CASE
 ```java
-//good example
+
+        //good example
 	public static final int REQUEST_SELECT_CONTACT = 100;
-//bad example
+
+        //bad example
 	private static final boolean firstTime = false;
 ```
 ##2. Formatting
@@ -113,12 +123,12 @@ Constants must be written in SCREAMING_SNAKE_CASE
 
 Tabulation must be 4 spaces sized
 ```java
-//good example
+        //good example
 	if(comradesViews.length > i) {
 		button = comradesViews[i];
 	}
 
-//bad example
+        //bad example
 	if (comradesViews.length > i) {
 	  button = comradesViews[i];
 	}
@@ -128,14 +138,14 @@ Tabulation must be 4 spaces sized
 
 The maximum size for a single line is 110 characters. The command should br divided in many lines as necessary to increase the visibility of the code. Instructions that have muktiple lines should be aligned with the '+' operator of the following line and the ones that does not have a '+' operator should follow the tabs rule, using a 4 space size identation to show that the instruction belongs to the line above.
 ```java
-//good example
+        //good example
 	contentToPost = getString(R.string.confirmation_message1) + " " 
 		+ counter + " " + getString(R.string.confirmation_message3) + " " 
 		+ getString(R.string.receive_log);
 	CustomAlertDialogFragment customAlertDialogFragment = 
 		CustomAlertDialogFragment.newInstance(getString(R.string.no_comrade_title),getString(R.string.no_comrade_msg));
 
-//bad example
+        //bad example
 	contentToPost = getString(R.string.confirmation_message1)+ " " + counter + " "+ getString(R.string.confirmation_message3) +" " + getString(R.string.receive_log);
 	CustomAlertDialogFragment customAlertDialogFragment = CustomAlertDialogFragment.newInstance(getString(R.string.no_comrade_title),getString(R.string.no_comrade_msg));
 ```
@@ -144,14 +154,14 @@ The maximum size for a single line is 110 characters. The command should br divi
 
 The logic groups should be separated by a single blank new line.
 ```java
-//good example
+        //good example
 	TextView reporting_step1 = (TextView) rootView.findViewById(R.id.reporting_step1);
 	TextView reporting_step2 = (TextView) rootView.findViewById(R.id.reporting_step2);
 	
 	reporting_step1.setText(Html.fromHtml(getResources().getString(R.string.helping1)));
 	reporting_step2.setText(Html.fromHtml(getResources().getString(R.string.helping2)));
 	
-//bad example
+        //bad example
 	TextView reporting_step1 = (TextView) rootView.findViewById(R.id.reporting_step1);
 	TextView reporting_step2 = (TextView) rootView.findViewById(R.id.reporting_step2);
 	reporting_step1.setText(Html.fromHtml(getResources().getString(R.string.helping1)));
@@ -166,7 +176,7 @@ The logic groups should be separated by a single blank new line.
 * They must be closed at the sabe position horizontaly where it was opened
 * There should always be a opening and closing brackets in every logic group
 ```java
-//good example
+        //good example
 	for(String number : numbers) {
             if (!number.isEmpty()) {
                 try {
@@ -179,7 +189,7 @@ The logic groups should be separated by a single blank new line.
             }
         }
 
-//bad example
+        //bad example
 	if(counter!=0)
     {
     	// If Code
@@ -202,14 +212,14 @@ All logic, math and boolean operators should be treated this way, regarding just
 Operators `:`, `?`, `=`, `<`, `>`, `<=`, `>=`, `==`, `+=`, `-=`, `+`, `-`, `*`, `\`
 ```java
 
-//good example
+    //good example
     String title = getArguments().getString(TITLE_KEY);
 
     if(title != null) {
         // ...
     }
 
-//bad example
+    //bad example
     String title=getArguments().getString(TITLE_KEY);
 
     if(title!= null) {
@@ -223,7 +233,7 @@ There must not be spaces after or before `[`, `]` and `(`. Excluding just the `)
 
 There should not be a space after a method name, `if`, `else if`, `switch`, `for`, `while`, `try`, `catch`.
 ```java
-//good example
+    //good example
     public void onClick(View v) {
         // ...
     }
@@ -235,7 +245,7 @@ There should not be a space after a method name, `if`, `else if`, `switch`, `for
         // ...
     }
 
-//bad example
+    //bad example
     public void onClick (View v){
         // ...
     }
@@ -303,13 +313,99 @@ The comments must be first initialized with a capital letter and ended with a fi
             return null;
         }
  }
-	
+
+```	
+
+**3.3 Language of Comments**
+
+* The comments should be written in the language used in the code.
+
+**3.4 Overridden methods**
+
+* Must be placed @Override before all the methods overridden.
+
+```java
+    //good example
+    @Override
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+
+    //bad example
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+
+```
+
+**3.5 indentation as the comment**
+
+* The comments should have the same indentation as the code.
+
+```java
+    //good example
+    // This method invokes the onCreat parent class.
+    @Override
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+
+//bad example
+
+// This method invokes the onCreat parent class.
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+
+```
+
+**3.6 Start of comment**
+
+* The comments should start with uppercase.
+
+```java
+    //good example
+    // This method invokes the onCreat parent class.
+    @Override
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+
+    //bad example
+
+    // this method invokes the onCreat parent class.
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+
+```
+**3.6 Type of comment**
+
+* It has to be used ``//`` to comments with just one line and ``/*`` ... ``*/`` to comments with more than one line.
+
+```java
+    //good example
+    // This method invokes the onCreat parent class.
+    @Override
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+
+    //bad example
+
+    /* 
+    * This method invokes the onCreat parent class.
+    */
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+
 ```
 
 ##4. Exception handling
 When you finish the `try` block, the `catch` must start in the same line with a space of the end of one and the beginning of the other.
 ```java
-// good example
+        //good example
 	try {
 	    selectedButton = v;
 	    Intent intent = new Intent(Intent.ACTION_PICK, ContactsContract.Contacts.CONTENT_URI);
@@ -326,7 +422,7 @@ When you finish the `try` block, the `catch` must start in the same line with a 
 		// Throw exception
 	}
 
-// bad example
+        // bad example
 	try{
 	    index = Integer.parseInt( tag ) - 1 ;
 	}
@@ -338,7 +434,7 @@ When you finish the `try` block, the `catch` must start in the same line with a 
 
 ##5. Good practices
 
-**4.1 Commits** 
+**5.1 Commits** 
 
 * Use meaningful commits mensages 
 * Do not commit small fragments of change (Over commit)
