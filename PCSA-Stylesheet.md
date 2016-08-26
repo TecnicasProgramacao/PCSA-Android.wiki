@@ -17,10 +17,11 @@ This document brings a series of coding conventions to be used in the PCSA-Andro
 
 All the project files should use UpperCamelCase on its name.
 ```java
-        //good example
+    
+    //good example
 	CustomAlertDialogFragment.java
 
-        //bad example
+    //bad example
 	Customalertdialogfragment.java
 	Custom_Alert_Dialog_Fragment.java
 	customAlertDialogFragment.java
@@ -31,11 +32,11 @@ All the project files should use UpperCamelCase on its name.
 The atributes must be written in lowerCamelCase and there should be only one per line. Furthermore, the atributes should not be abbreviated must not have special characters. 
 ```java
 
-        //good example
+    //good example
 	private Vibrator vibrator;
 	ImageView[] comradesViews;
 
-        //bad example
+    //bad example
 	ImageView[] comrades_views;
 	ImageView[] comradesviews;
 	ImageView[] ComradesViews;
@@ -49,7 +50,7 @@ The atributes must be written in lowerCamelCase and there should be only one per
 * After the closing parenthesis there should be a blank space before the opening bracket
 ```java
 
-        //good example
+    //good example
 	private EditText findInput(View view) {
 
 	}
@@ -58,7 +59,7 @@ The atributes must be written in lowerCamelCase and there should be only one per
 	
 	}
 
-        //bad example
+    //bad example
 	protected void onActivityResult(int requestCode,int resultCode,Intent data) {
 	
 	}
@@ -72,7 +73,7 @@ The atributes must be written in lowerCamelCase and there should be only one per
 For classes and interfaces their name should begin with a capital letter, be in the singular form, and must not be abbreviated. Names composed by multiple words should use the UpperCamelCase and there should not be any other character that is not present in the alphabet.
 ```java
 
-        //good example
+    //good example
 	public class Confidentiality {
 		// Class code.
 	}
@@ -81,7 +82,7 @@ For classes and interfaces their name should begin with a capital letter, be in 
 		// Class code.
 	}
 
-        //bad example
+    //bad example
 	public class Trustees {
 		// Class code.
 	}
@@ -111,10 +112,10 @@ Treat acronyms as a word.
 Constants must be written in SCREAMING_SNAKE_CASE
 ```java
 
-        //good example
+    //good example
 	public static final int REQUEST_SELECT_CONTACT = 100;
 
-        //bad example
+    //bad example
 	private static final boolean firstTime = false;
 ```
 ##2. Formatting
@@ -123,12 +124,12 @@ Constants must be written in SCREAMING_SNAKE_CASE
 
 Tabulation must be 4 spaces sized
 ```java
-        //good example
+    //good example
 	if(comradesViews.length > i) {
 		button = comradesViews[i];
 	}
 
-        //bad example
+    //bad example
 	if (comradesViews.length > i) {
 	  button = comradesViews[i];
 	}
@@ -138,14 +139,14 @@ Tabulation must be 4 spaces sized
 
 The maximum size for a single line is 110 characters. The command should br divided in many lines as necessary to increase the visibility of the code. Instructions that have muktiple lines should be aligned with the '+' operator of the following line and the ones that does not have a '+' operator should follow the tabs rule, using a 4 space size identation to show that the instruction belongs to the line above.
 ```java
-        //good example
+    //good example
 	contentToPost = getString(R.string.confirmation_message1) + " " 
 		+ counter + " " + getString(R.string.confirmation_message3) + " " 
 		+ getString(R.string.receive_log);
 	CustomAlertDialogFragment customAlertDialogFragment = 
 		CustomAlertDialogFragment.newInstance(getString(R.string.no_comrade_title),getString(R.string.no_comrade_msg));
 
-        //bad example
+    //bad example
 	contentToPost = getString(R.string.confirmation_message1)+ " " + counter + " "+ getString(R.string.confirmation_message3) +" " + getString(R.string.receive_log);
 	CustomAlertDialogFragment customAlertDialogFragment = CustomAlertDialogFragment.newInstance(getString(R.string.no_comrade_title),getString(R.string.no_comrade_msg));
 ```
@@ -154,14 +155,14 @@ The maximum size for a single line is 110 characters. The command should br divi
 
 The logic groups should be separated by a single blank new line.
 ```java
-        //good example
+    //good example
 	TextView reporting_step1 = (TextView) rootView.findViewById(R.id.reporting_step1);
 	TextView reporting_step2 = (TextView) rootView.findViewById(R.id.reporting_step2);
 	
 	reporting_step1.setText(Html.fromHtml(getResources().getString(R.string.helping1)));
 	reporting_step2.setText(Html.fromHtml(getResources().getString(R.string.helping2)));
 	
-        //bad example
+    //bad example
 	TextView reporting_step1 = (TextView) rootView.findViewById(R.id.reporting_step1);
 	TextView reporting_step2 = (TextView) rootView.findViewById(R.id.reporting_step2);
 	reporting_step1.setText(Html.fromHtml(getResources().getString(R.string.helping1)));
@@ -176,7 +177,7 @@ The logic groups should be separated by a single blank new line.
 * They must be closed at the sabe position horizontaly where it was opened
 * There should always be a opening and closing brackets in every logic group
 ```java
-        //good example
+    //good example
 	for(String number : numbers) {
             if (!number.isEmpty()) {
                 try {
@@ -189,7 +190,7 @@ The logic groups should be separated by a single blank new line.
             }
         }
 
-        //bad example
+    //bad example
 	if(counter!=0)
     {
     	// If Code
@@ -440,3 +441,24 @@ When you finish the `try` block, the `catch` must start in the same line with a 
 * Do not commit small fragments of change (Over commit)
 * Do not add a merge commit
 
+**5.2 Fixed numbers ** 
+
+* Use constants instead of fixed numbers and strings in the code.
+
+```java
+    //good example
+    private final Double INVALID_VALUE = Double.valueOf(91);
+    private Double value = INVALID_VALUE;
+
+    //bad example
+    private Double latitude = Double.valueOf(91);
+
+```
+
+**5.2 Methods ** 
+
+* A method must do only one task.
+
+**5.3 Variables **
+
+* A variable must be declared in the more closed possible scope
