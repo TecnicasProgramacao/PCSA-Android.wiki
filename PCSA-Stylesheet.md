@@ -441,7 +441,7 @@ When you finish the `try` block, the `catch` must start in the same line with a 
 * Do not commit small fragments of change (Over commit)
 * Do not add a merge commit
 
-**5.2 Fixed numbers ** 
+**5.2 Fixed numbers** 
 
 * Use constants instead of fixed numbers and strings in the code.
 
@@ -455,10 +455,10 @@ When you finish the `try` block, the `catch` must start in the same line with a 
 
 ```
 
-**5.2 Methods ** 
+**5.2 Methods** 
 
 * A method must do only one task.
 
-**5.3 Variables **
+**5.3 Variables**
 
 * A variable must be declared in the more closed possible scope
