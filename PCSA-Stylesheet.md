@@ -4,7 +4,7 @@ This document brings a series of coding conventions to be used in the PCSA-Andro
 
 1.  [Naming](#1-naming)
 2.  [Formatting](#2-formatting)
-3.  [Comments](#3-omments)
+3.  [Comments](#3-comments)
 4.  [Exception handling](#4-exception-handling)
 5.  [Good practices](#5-good-practices)
 
