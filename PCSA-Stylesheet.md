@@ -263,7 +263,7 @@ There should not be a space after a method name, `if`, `else if`, `switch`, `for
 
 The comments must be first initialized with a capital letter and ended with a final dot '.' to indicate it's end. 
 
-**3.1 Class comment**
+**3.1 Class header**
 
 * To document a class the `/* */` block comment should be used, with every new comment line precedded with a `*`.
 * The first line should be only composed by the opening comment block `/*`
