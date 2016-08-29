@@ -290,6 +290,7 @@ The comments must be first initialized with a capital letter and ended with a fi
 * The method comment must have a paragraph stating what is the purpouse of the method and it's proper behaviour
 * There must be the tag `@param`, if there are any parameters, explaining the meaning of it
 * There must be the tag `@return`, if the method is not a `void` method, explaining what is the returned result 
+* Use tags according to the [javadoc documentation](http://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)
 ```java
 // Example
 /**
