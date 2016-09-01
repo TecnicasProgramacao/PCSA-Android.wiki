@@ -232,14 +232,14 @@ Operators `:`, `?`, `=`, `<`, `>`, `<=`, `>=`, `==`, `+=`, `-=`, `+`, `-`, `*`, 
 
 There must not be spaces after or before `[`, `]` and `(`. Excluding just the `)` as there must be a space after it when it is written in blocks and is followed by a `{`.
 
-There should not be a space after a method name, `if`, `else if`, `switch`, `for`, `while`, `try`, `catch`.
+There will be a space after a method name, `if`, `else if`, `switch`, `for`, `while`, `try`, `catch`.
 ```java
 // Good Code
     public void onClick(View v) {
         // ...
     }
 
-    if(faqDesc.getVisibility() == View.INVISIBLE) {
+    if (faqDesc.getVisibility() == View.INVISIBLE) {
         // ...
     }
     else {
