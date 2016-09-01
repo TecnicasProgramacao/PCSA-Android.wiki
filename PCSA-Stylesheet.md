@@ -459,6 +459,24 @@ When you finish the `try` block, the `catch` must start in the same line with a 
 
 * A method must do only one task.
 
+* Parameters that are not changed within the framework of a function must be passed as a constant
+
+```java
+// Good Code
+    public View onCreateView(final LayoutInflater inflater, final ViewGroup container, final Bundle savedInstanceState) {
+        View v = inflater.inflate(R.layout.intro, container, false);
+        return v;
+    }
+
+// Bad Code
+    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+        View v = inflater.inflate(R.layout.intro, container, false);
+        return v;
+    }
+
+```
+
+
 **5.3 Variables**
 
 * A variable must be declared in the more closed possible scope
