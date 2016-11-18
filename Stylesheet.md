@@ -137,9 +137,10 @@ Este documento trás uma série de convenções de codificação a serem utiliza
 
 `    //bad example`
 
-**3.2** Marcadores com comentários devem começar com '/* TO DO:' e terminar com '.*/'. Não devem utilizar mais de duas linhas.
+**3.3** Marcadores com comentários devem começar com '/* TO DO:', seguida da mensagem e terminar com '.*/'. Não se deve utilizar mais de duas linhas para alguma marcação.
 
 `    //good example`
+
 /* TO DO: change dates to positive numbers. */
     if (date == -1) {
         date = 11;
@@ -147,6 +148,8 @@ Este documento trás uma série de convenções de codificação a serem utiliza
     }
 
 `    //bad example`
+
+
 /* To do: change dates to positive numbers.
  * Change all these dates to positive numbers.
  * Be careful ... */
