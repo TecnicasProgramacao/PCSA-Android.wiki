@@ -403,6 +403,34 @@ The comments must be first initialized with a capital letter and ended with a fi
 
 ```
 
+**3.7** Markers
+
+To do markers should start with /* TO DO:`, followed by the to do message, end end with `.*/`.
+
+Markers comments should use 2 lines of code at most.
+
+`    //good example`
+
+    /* TO DO: change dates to positive numbers. */
+
+    if (date == -1) {
+        date = 11;
+        myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
+    }
+
+`    //bad example`
+
+    /* To do: change dates to positive numbers.
+     * Change all these dates to positive numbers.
+     * Be careful ... */
+
+    if (date == -1) {
+        date = 11;
+        myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
+    }
+
+```
+
 ##4. Exception handling
 When you finish the `try` block, the `catch` must start in the same line with a space of the end of one and the beginning of the other.
 ```java
