@@ -430,8 +430,8 @@ if(date == -1) {
 }
 ```
 
-*Do nothing: every structural condition should have a default behavior, i.e: every if/else if must be ended by else, and switch cases must be ended by default:. 
-In case there's nothing to do in the default behavior, it should be explicit that there is nothing to do by placing a marker: '// Do nothing.'.
+*Do nothing:* every structural condition should have a default behavior, i.e: every if/else if must be ended by else, and switch cases must be ended by default:. 
+In case there's nothing to do in the default behavior, it should be explicit that there is nothing to do by placing a marker: `// Do nothing.`.
 
 `    //good example`
 
