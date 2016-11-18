@@ -137,7 +137,9 @@ Este documento trás uma série de convenções de codificação a serem utiliza
 
 `    //bad example`
 
-**3.3** Marcadores com comentários devem começar com '/* TO DO:', seguida da mensagem e terminar com '.*/'. Não se deve utilizar mais de duas linhas para alguma marcação.
+**3.3** Marcadores com comentários devem começar com `/* TO DO:`, seguida da mensagem e terminar com `.*/`.
+
+Não se deve utilizar mais de duas linhas para alguma marcação.
 
 `    //good example`
 
