@@ -405,7 +405,7 @@ The comments must be first initialized with a capital letter and ended with a fi
 
 **3.7 Markers**
 
-To do markers should start with `/* TO DO:`, followed by the to do message, end end with `.*/`.
+*To do markers should start with `/* TO DO:`, followed by the to do message, end end with `.*/`.
 Markers comments should use 2 lines of code at most.
 
 `    //good example`
@@ -427,6 +427,45 @@ if(date == -1) {
 if(date == -1) {
     date = 11;
     myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
+}
+```
+
+*Do nothing: every structural condition should have a default behavior, i.e: every if/else if must be ended by else, and switch cases must be ended by default:. 
+In case there's nothing to do in the default behavior, it should be explicit that there is nothing to do by placing a marker: '// Do nothing.'.
+
+`    //good example`
+
+```java
+switch (status) {
+    case 0:
+        dr = getResources().getDrawable(R.drawable.accept_medi_checked_tiny);
+        gridcell.setCompoundDrawablesWithIntrinsicBounds(null, dr, null, null);
+        gridcell.setTextColor(getResources().getColor(R.color.green));
+        break;
+    case 1:
+        // ...
+        break;
+    case 2:
+        // ...
+        break;
+    default:
+        // Do nothing.
+}
+```
+
+`    //bad example`
+
+```java
+switch (status) {
+    case 0:
+        // ...
+        break;
+    case 1:
+        // ...
+        break;
+    case 2:
+        // ...
+        break;
 }
 ```
 
