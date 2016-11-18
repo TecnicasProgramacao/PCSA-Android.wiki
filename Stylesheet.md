@@ -144,10 +144,15 @@ Não se deve utilizar mais de duas linhas para alguma marcação.
 `    //good example`
 
 /* TO DO: change dates to positive numbers. */
+
     if (date == -1) {
+
         date = 11;
+
         myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
+
     }
+
 
 `    //bad example`
 
