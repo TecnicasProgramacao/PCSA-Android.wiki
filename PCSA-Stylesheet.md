@@ -410,15 +410,18 @@ Markers comments should use 2 lines of code at most.
 
 `    //good example`
 
+```java
     /* TO DO: change dates to positive numbers. */
 
     if (date == -1) {
         date = 11;
         myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
     }
+```
 
 `    //bad example`
 
+```java
     /* To do: change dates to positive numbers.
      * Change all these dates to positive numbers.
      * Be careful ... */
@@ -427,6 +430,7 @@ Markers comments should use 2 lines of code at most.
         date = 11;
         myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
     }
+```
 
 ##4. Exception handling
 When you finish the `try` block, the `catch` must start in the same line with a space of the end of one and the beginning of the other.
