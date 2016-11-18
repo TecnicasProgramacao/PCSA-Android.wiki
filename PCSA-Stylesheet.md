@@ -405,7 +405,7 @@ The comments must be first initialized with a capital letter and ended with a fi
 
 **3.7 Markers**
 
-To do markers should start with /* TO DO:`, followed by the to do message, end end with `.*/`.
+To do markers should start with `/* TO DO:`, followed by the to do message, end end with `.*/`.
 Markers comments should use 2 lines of code at most.
 
 `    //good example`
