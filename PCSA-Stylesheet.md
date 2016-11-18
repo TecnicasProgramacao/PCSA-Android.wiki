@@ -428,8 +428,6 @@ Markers comments should use 2 lines of code at most.
         myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
     }
 
-```
-
 ##4. Exception handling
 When you finish the `try` block, the `catch` must start in the same line with a space of the end of one and the beginning of the other.
 ```java
