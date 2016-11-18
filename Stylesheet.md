@@ -137,6 +137,24 @@ Este documento trás uma série de convenções de codificação a serem utiliza
 
 `    //bad example`
 
+**3.2** Marcadores com comentários devem começar com '/* TO DO:' e terminar com '.*/'. Não devem utilizar mais de duas linhas.
+
+`    //good example`
+/* TO DO: change dates to positive numbers. */
+    if (date == -1) {
+        date = 11;
+        myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
+    }
+
+`    //bad example`
+/* To do: change dates to positive numbers.
+ * Change all these dates to positive numbers.
+ * Be careful ... */
+    if (date == -1) {
+        date = 11;
+        myear = Calendar.getInstance().get(Calendar.YEAR) - 1;
+    }
+
 # 4. Boas práticas
 
 **4.1** Faça um comentário no início do arquivo informando o que o código faz, essa explicação deve ser feita iniciando com letra maiúscula e terminando com ponto final. 
